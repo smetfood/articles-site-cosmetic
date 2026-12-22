@@ -1,0 +1,27 @@
+{
+  "titre": "Eau de riz sur les cheveux : bienfaits et mode d’emploi",
+  "extrait": "Douceur, brillance, pousse : ce que l’eau de riz fait vraiment aux cheveux, comment la préparer et quand l’éviter.",
+  "categorie": 7,
+  "requete": "eau de riz cheveux",
+  "photos": [
+    {
+      "fichier": "femme-yao-cheveux-longs.jpg",
+      "alt": "Femme yao montrant ses très longs cheveux près des rizières de Longji, en Chine",
+      "source": "https://commons.wikimedia.org/wiki/File:A_yao_woman%27s_hair_from_daily_use_of_rice_water.jpg",
+      "auteur": "Arian Zwegers",
+      "licence": "CC BY 2.0",
+      "id": 60,
+      "url": "https://cosmetic.cosmetfood.net/wp-content/uploads/2026/12/femme-yao-cheveux-longs.jpg"
+    },
+    {
+      "fichier": "riz-cru-bol.jpg",
+      "alt": "Riz blanc cru dans un bol en céramique bleu et blanc",
+      "source": "https://commons.wikimedia.org/wiki/File:Uncooked_ST25_rice_on_bamboo_surface.jpg",
+      "auteur": "VinhNguyen.1257",
+      "licence": "CC BY-SA 4.0",
+      "id": 61,
+      "url": "https://cosmetic.cosmetfood.net/wp-content/uploads/2026/12/riz-cru-bol.jpg"
+    }
+  ],
+  "id": 62
+}
