@@ -19,7 +19,7 @@ Repérés le 22 décembre 2026. Vérifier la tendance et les sources avant de r�
 | Sujet | Date | État |
 |---|---|---|
 | Acide azélaïque | 2026-12-22 | publié |
-| Eau de riz sur les cheveux | 2026-12-22 | brouillon n° 62, à relire |
+| Eau de riz sur les cheveux | 2026-12-22 | publié |
 
 ## Sources des tendances
 - https://www.countryandtownhouse.com/style/health-and-beauty/skincare-trends-2027/
