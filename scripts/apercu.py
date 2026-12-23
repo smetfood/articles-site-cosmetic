@@ -39,5 +39,5 @@ def featured(m):
     return re.sub(r'src="[^"]*"', f'src="{meta["photos"][0]["url"]}"', tag, count=1)
 
 
-page = re.sub(r"<img[^>]*wp-post-image[^>]*>", featured, page, count=1)
+page = re.sub(r"<img[^>]*wp-post-image[^>]*>", featured if meta["photos"] else "", page, count=1)
 pathlib.Path(out).write_text(page.replace('loading="lazy"', ""))

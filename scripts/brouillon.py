@@ -53,10 +53,13 @@ def main(folder, photos):
     if "{{" in html:
         sys.exit("Une photo citée dans article.html manque dans article.json.")
 
-    post = call("POST", f"/posts/{meta['id']}" if meta.get("id") else "/posts", {
+    fields = {
         "status": "draft", "title": meta["titre"], "slug": folder.name,
         "excerpt": meta["extrait"], "content": html,
-        "categories": [meta["categorie"]], "featured_media": meta["photos"][0]["id"]})
+        "categories": [meta["categorie"]]}
+    if meta["photos"]:
+        fields["featured_media"] = meta["photos"][0]["id"]
+    post = call("POST", f"/posts/{meta['id']}" if meta.get("id") else "/posts", fields)
     meta["id"] = post["id"]
     save()
     print(post["id"], post["status"], post["link"])

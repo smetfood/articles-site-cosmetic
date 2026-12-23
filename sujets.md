@@ -5,10 +5,9 @@ Repérés le 22 décembre 2026. Vérifier la tendance et les sources avant de r�
 ## À traiter
 | Sujet | Catégorie | Lien « rituels du monde » |
 |---|---|---|
-| Astaxanthine : l'antioxydant rouge | Ingrédients | aucun |
 | PDRN végétal : que vaut l'alternative au saumon ? | Ingrédients | Corée |
 | Spray à l'acide hypochloreux : utile ou gadget ? | Soins | aucun |
-| Masque LED rouge : ce que disent les études | Soins | aucun |
+| Masque LED rouge : ce que disent les études (photo libre à trouver) | Soins | aucun |
 | Patchs pour les yeux : bien les choisir | Conseils | à vérifier |
 | Acide tranexamique et taches | Ingrédients | aucun |
 | Postbiotiques en cosmétique | Ingrédients | aucun |
@@ -20,6 +19,7 @@ Repérés le 22 décembre 2026. Vérifier la tendance et les sources avant de r�
 |---|---|---|
 | Acide azélaïque | 2026-12-22 | publié |
 | Eau de riz sur les cheveux | 2026-12-22 | publié |
+| Astaxanthine | 2026-12-23 | brouillon, photos à ajouter |
 
 ## Sources des tendances
 - https://www.countryandtownhouse.com/style/health-and-beauty/skincare-trends-2027/
