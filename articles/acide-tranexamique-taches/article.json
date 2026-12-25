@@ -1,0 +1,27 @@
+{
+  "titre": "Acide tranexamique : efficace contre les taches ?",
+  "extrait": "Mélasma, marques d’acné : ce que l’acide tranexamique peut faire contre les taches, comment l’utiliser et ses limites.",
+  "categorie": 9,
+  "requete": "acide tranexamique taches",
+  "photos": [
+    {
+      "fichier": "etagere-soins-visage.jpg",
+      "alt": "Étagère de soins du visage, avec des sérums et des crèmes",
+      "source": "https://commons.wikimedia.org/wiki/File:Woman_reaches_for_a_cosmetic_product_in_a_display.jpg",
+      "auteur": "Shixart1985",
+      "licence": "CC BY 2.0",
+      "id": 67,
+      "url": "https://cosmetic.cosmetfood.net/wp-content/uploads/2026/12/etagere-soins-visage.jpg"
+    },
+    {
+      "fichier": "creme-solaire-ciel-bleu.jpg",
+      "alt": "Flacon de crème solaire tenu devant un ciel bleu",
+      "source": "https://commons.wikimedia.org/wiki/File:Sunscreen_Sonnencreme_in_Z%C3%BCrich_Switzerland.jpg",
+      "auteur": "Alpantex",
+      "licence": "CC BY-SA 4.0",
+      "id": 68,
+      "url": "https://cosmetic.cosmetfood.net/wp-content/uploads/2026/12/creme-solaire-ciel-bleu.jpg"
+    }
+  ],
+  "id": 69
+}
