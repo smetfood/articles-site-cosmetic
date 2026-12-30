@@ -5,7 +5,6 @@ Repérés le 22 décembre 2026. Vérifier la tendance et les sources avant de r�
 ## À traiter
 | Sujet | Catégorie | Lien « rituels du monde » |
 |---|---|---|
-| PDRN végétal : que vaut l'alternative au saumon ? | Ingrédients | Corée |
 | Spray à l'acide hypochloreux : utile ou gadget ? | Soins | aucun |
 | Masque LED rouge : ce que disent les études (photo libre à trouver) | Soins | aucun |
 | Postbiotiques en cosmétique | Ingrédients | aucun |
@@ -17,9 +16,10 @@ Repérés le 22 décembre 2026. Vérifier la tendance et les sources avant de r�
 |---|---|---|
 | Acide azélaïque | 2026-12-22 | publié |
 | Eau de riz sur les cheveux | 2026-12-22 | publié |
-| Astaxanthine | 2026-12-23 | brouillon, photos à ajouter |
+| Astaxanthine | 2026-12-23 | brouillon, à relire |
 | Patchs pour les yeux | 2026-12-24 | publié |
 | Acide tranexamique et taches | 2026-12-25 | publié |
+| PDRN végétal | 2026-12-30 | brouillon, à relire |
 
 ## Sources des tendances
 - https://www.countryandtownhouse.com/style/health-and-beauty/skincare-trends-2027/

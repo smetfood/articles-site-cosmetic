@@ -1,0 +1,27 @@
+{
+  "titre": "PDRN végétal : que vaut l’alternative au saumon ?",
+  "extrait": "Star de la K-beauty, le PDRN végétal promet une peau plus ferme. Ce que disent les études, comment l’utiliser et ses limites.",
+  "categorie": 9,
+  "requete": "PDRN végétal",
+  "photos": [
+    {
+      "fichier": "riz-blanc-pdrn-vegetal.jpg",
+      "alt": "Grains de riz blanc dans un bol bleu et blanc",
+      "source": "https://commons.wikimedia.org/wiki/File:Uncooked_ST25_rice_on_bamboo_surface.jpg",
+      "auteur": "VinhNguyen.1257",
+      "licence": "CC BY-SA 4.0",
+      "id": 72,
+      "url": "https://cosmetic.cosmetfood.net/wp-content/uploads/2026/12/riz-blanc-pdrn-vegetal.jpg"
+    },
+    {
+      "fichier": "serums-cremes-etagere.jpg",
+      "alt": "Flacons de sérum et pots de crème sur un plateau en marbre",
+      "source": "https://commons.wikimedia.org/wiki/File:Woman_reaches_for_a_cosmetic_product_in_a_display.jpg",
+      "auteur": "Shixart1985",
+      "licence": "CC BY 2.0",
+      "id": 73,
+      "url": "https://cosmetic.cosmetfood.net/wp-content/uploads/2026/12/serums-cremes-etagere.jpg"
+    }
+  ],
+  "id": 74
+}

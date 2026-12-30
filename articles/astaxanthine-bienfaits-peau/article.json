@@ -3,6 +3,25 @@
   "extrait": "Antioxydant rouge issu d’une microalgue, l’astaxanthine est partout. Ce que montrent les études sur la peau, en sérum et en complément.",
   "categorie": 9,
   "requete": "astaxanthine peau",
-  "photos": [],
+  "photos": [
+    {
+      "fichier": "conserver-cosmetiques-date-ouverture.jpg",
+      "alt": "Pot de crème de jour tout juste ouvert, couvercle posé à côté",
+      "source": "https://commons.wikimedia.org/wiki/File:Day_cream_02.jpg",
+      "auteur": "Benff",
+      "licence": "CC BY-SA 4.0",
+      "id": 32,
+      "url": "https://cosmetic.cosmetfood.net/wp-content/uploads/2026/12/conserver-cosmetiques-date-ouverture.jpg"
+    },
+    {
+      "fichier": "saumon-cru.jpg",
+      "alt": "Tranches de saumon cru à la chair orangée",
+      "source": "https://commons.wikimedia.org/wiki/File:Raw_salmon_fillets.jpg",
+      "auteur": "FULVIO_TOGNON",
+      "licence": "CC0",
+      "id": 75,
+      "url": "https://cosmetic.cosmetfood.net/wp-content/uploads/2026/12/saumon-cru.jpg"
+    }
+  ],
   "id": 64
 }
