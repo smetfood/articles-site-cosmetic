@@ -18,7 +18,7 @@ Repérés le 22 décembre 2026. Vérifier la tendance et les sources avant de r�
 | Acide azélaïque | 2026-12-22 | publié |
 | Eau de riz sur les cheveux | 2026-12-22 | publié |
 | Astaxanthine | 2026-12-23 | brouillon, photos à ajouter |
-| Patchs pour les yeux | 2026-12-24 | brouillon, à relire |
+| Patchs pour les yeux | 2026-12-24 | publié |
 | Acide tranexamique et taches | 2026-12-25 | brouillon, à relire |
 
 ## Sources des tendances
