@@ -1,0 +1,27 @@
+{
+  "titre": "Maquillage à paillettes : briller sans abîmer ses yeux",
+  "extrait": "Maquillage à paillettes : comment l’appliquer, le faire tenir et le retirer sans irriter vos yeux, et ce que dit la règle européenne.",
+  "categorie": 8,
+  "requete": "maquillage à paillettes",
+  "photos": [
+    {
+      "fichier": "maquillage-paillettes-femme.jpg",
+      "alt": "Femme souriante avec des paillettes sur les cheveux et les épaules",
+      "source": "https://commons.wikimedia.org/wiki/File:Applying_glitter_(42840373101).jpg",
+      "auteur": "Faye Kinnit",
+      "licence": "CC BY 2.0",
+      "id": 78,
+      "url": "https://cosmetic.cosmetfood.net/wp-content/uploads/2026/12/maquillage-paillettes-femme.jpg"
+    },
+    {
+      "fichier": "double-nettoyage-visage-japonais.jpg",
+      "alt": "Femme se rinçant le visage au-dessus d’un lavabo",
+      "source": "https://commons.wikimedia.org/wiki/File:Woman_washes_her_face_at_a_bathroom_sink.jpg",
+      "auteur": "Shixart1985",
+      "licence": "CC BY 2.0",
+      "id": 24,
+      "url": "https://cosmetic.cosmetfood.net/wp-content/uploads/2026/12/double-nettoyage-visage-japonais.jpg"
+    }
+  ],
+  "id": 79
+}

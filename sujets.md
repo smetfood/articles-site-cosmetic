@@ -9,7 +9,6 @@ Repérés le 22 décembre 2026. Vérifier la tendance et les sources avant de r�
 | Masque LED rouge : ce que disent les études (photo libre à trouver) | Soins | aucun |
 | Postbiotiques en cosmétique | Ingrédients | aucun |
 | Ongles « jelly plaid » : le tartan translucide | Conseils | Écosse, à vérifier |
-| Maquillage duochrome et paillettes | Conseils | aucun |
 
 ## Faits
 | Sujet | Date | État |
@@ -20,6 +19,7 @@ Repérés le 22 décembre 2026. Vérifier la tendance et les sources avant de r�
 | Patchs pour les yeux | 2026-12-24 | publié |
 | Acide tranexamique et taches | 2026-12-25 | publié |
 | PDRN végétal | 2026-12-30 | brouillon, à relire |
+| Maquillage à paillettes | 2026-12-31 | brouillon, à relire |
 
 ## Sources des tendances
 - https://www.countryandtownhouse.com/style/health-and-beauty/skincare-trends-2027/
